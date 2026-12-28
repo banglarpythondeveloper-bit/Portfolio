@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-soft: var(--surface-soft);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --font-sans: 'DM Sans', 'Segoe UI', sans-serif;
+  --font-heading: 'Manrope', 'Segoe UI', sans-serif;
+  --shadow-card: var(--card-shadow);
+}
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #23332d;
+  background: #f8f8f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --page: #f8f8f4;
+  --surface: #fff;
+  --surface-soft: #f0f1eb;
+  --ink: #23332d;
+  --muted: #788079;
+  --line: #e2e5dc;
+  --accent: #c5f277;
+  --accent-deep: #b7e766;
+  --header-bg: rgb(248 248 244 / 90%);
+  --card-shadow: 0 22px 60px rgb(34 51 45 / 10%);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  color: #edf2e8;
+  background: #171d19;
+  --page: #171d19;
+  --surface: #202822;
+  --surface-soft: #29332b;
+  --ink: #edf2e8;
+  --muted: #abb5a9;
+  --line: #344038;
+  --accent: #c5f277;
+  --accent-deep: #b7e766;
+  --header-bg: rgb(23 29 25 / 90%);
+  --card-shadow: 0 22px 60px rgb(0 0 0 / 28%);
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    min-width: 320px;
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  body {
+    min-width: 320px;
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a,
+  button {
+    color: inherit;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  ::selection {
+    color: #1d2b1f;
+    background: var(--accent);
+  }
+
+  :focus-visible {
+    outline: 2px solid #78a640;
+    outline-offset: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
