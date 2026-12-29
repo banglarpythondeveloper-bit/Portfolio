@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 515">
+  <rect width="900" height="515" fill="#e8ece6"/>
+  <circle cx="720" cy="102" r="142" fill="#d5e0cb"/>
+  <g transform="translate(191 86)">
+    <path d="M120 59c0-33 86-59 192-59s192 26 192 59v228c0 33-86 59-192 59s-192-26-192-59V59Z" fill="#293a30"/>
+    <ellipse cx="312" cy="59" rx="192" ry="59" fill="#344b3b"/>
+    <path d="M120 133c0 33 86 59 192 59s192-26 192-59M120 211c0 33 86 59 192 59s192-26 192-59" fill="none" stroke="#9cb58b" stroke-width="4"/>
+    <path d="M120 59v228M504 59v228" fill="none" stroke="#25342c" stroke-width="4"/>
+  </g>
+  <path d="M151 220h86m425 0h86M171 351h90m385 0h83" fill="none" stroke="#819b73" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="151" cy="220" r="9" fill="#c5f277"/>
+  <circle cx="748" cy="220" r="9" fill="#c5f277"/>
+  <circle cx="171" cy="351" r="9" fill="#c5f277"/>
+  <circle cx="729" cy="351" r="9" fill="#c5f277"/>
+  <text x="450" y="484" fill="#526051" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" letter-spacing="3">DATABASE-DRIVEN APPS</text>
+</svg>

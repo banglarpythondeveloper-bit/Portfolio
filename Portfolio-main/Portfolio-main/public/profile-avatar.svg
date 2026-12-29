@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" role="img" aria-labelledby="title">
+  <title id="title">Profile icon on a black background</title>
+  <rect width="640" height="760" fill="#080b09"/>
+  <circle cx="320" cy="270" r="92" fill="#c5f277"/>
+  <path d="M142 621c0-112 80-194 178-194s178 82 178 194v14H142v-14Z" fill="#c5f277"/>
+</svg>
